@@ -1,0 +1,38 @@
+17:53:41.244 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+17:53:41.265 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+17:53:41.266 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+17:53:41.267 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+17:53:41.298 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:17)oggger - ***** Starting TC_003 LoginDDT ****
+17:53:43.978 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:56)oggger - ***** Finish TC_003 LoginDDT ****
+17:53:43.989 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:17)oggger - ***** Starting TC_003 LoginDDT ****
+17:53:54.710 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:56)oggger - ***** Finish TC_003 LoginDDT ****
+17:53:54.714 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:17)oggger - ***** Starting TC_003 LoginDDT ****
+17:54:06.323 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:56)oggger - ***** Finish TC_003 LoginDDT ****
+17:54:06.326 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:17)oggger - ***** Starting TC_003 LoginDDT ****
+17:54:18.092 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:56)oggger - ***** Finish TC_003 LoginDDT ****
+17:54:18.110 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:17)oggger - ***** Starting TC_003 LoginDDT ****
+17:58:01.394 [main] DEBUG org.testng.log4testng.Logger.debug(Logger.java:82)oggger - suiteXmlPath: "C:\Users\Monther\eclipse-workspace2027\OpenCartPOM\grouping.xml"
+17:58:01.703 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Monther\eclipse-workspace2027\OpenCartPOM\grouping.xml
+
+17:58:07.333 [main] INFO  testCases.TC002_LoginTest.verify_Login(TC002_LoginTest.java:15)oggger - **** Staring TC_002_loginTest
+17:58:16.897 [main] INFO  testCases.TC002_LoginTest.verify_Login(TC002_LoginTest.java:35)oggger - **** Finish  TC_002_loginTest
+18:06:50.258 [main] DEBUG org.testng.log4testng.Logger.debug(Logger.java:82)oggger - suiteXmlPath: "C:\Users\Monther\eclipse-workspace2027\OpenCartPOM\grouping.xml"
+18:06:50.584 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Monther\eclipse-workspace2027\OpenCartPOM\grouping.xml
+
+18:06:55.180 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:20)oggger - **** Starting TC001_AccountRegistrationTest
+18:06:55.311 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:24)oggger - **** Click on My Account ******
+18:06:56.038 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:26)oggger - **** Click on Register Link ******
+18:06:56.040 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:30)oggger - **** Providing Customer Details ******
+18:06:59.931 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Validating Expected Message
+18:06:59.971 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:61)oggger - ***** Finish Test Case
+18:07:07.150 [main] INFO  testCases.TC002_LoginTest.verify_Login(TC002_LoginTest.java:15)oggger - **** Staring TC_002_loginTest
+18:07:09.221 [main] INFO  testCases.TC002_LoginTest.verify_Login(TC002_LoginTest.java:35)oggger - **** Finish  TC_002_loginTest
+18:11:29.469 [main] DEBUG org.testng.log4testng.Logger.debug(Logger.java:82)oggger - suiteXmlPath: "C:\Users\Monther\eclipse-workspace2027\OpenCartPOM\grouping.xml"
+18:11:29.775 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Monther\eclipse-workspace2027\OpenCartPOM\grouping.xml
+
+18:11:34.695 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:20)oggger - **** Starting TC001_AccountRegistrationTest
+18:11:34.806 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:24)oggger - **** Click on My Account ******
+18:11:35.727 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:26)oggger - **** Click on Register Link ******

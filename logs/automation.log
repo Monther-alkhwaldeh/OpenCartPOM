@@ -1,0 +1,21 @@
+21:06:56.652 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:61)oggger - ***** Finish Test Case
+21:07:11.022 [main] INFO  testCases.TC002_LoginTest.verify_Login(TC002_LoginTest.java:15)oggger - **** Staring TC_002_loginTest
+21:07:14.183 [main] INFO  testCases.TC002_LoginTest.verify_Login(TC002_LoginTest.java:37)oggger - **** Finish  TC_002_loginTest
+21:32:03.702 [main] DEBUG org.testng.log4testng.Logger.debug(Logger.java:82)oggger - suiteXmlPath: "C:\Users\Monther\eclipse-workspace2027\OpenCartPOM\master.xml"
+21:32:09.189 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:20)oggger - **** Starting TC001_AccountRegistrationTest
+21:32:09.491 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:24)oggger - **** Click on My Account ******
+21:32:10.159 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:26)oggger - **** Click on Register Link ******
+21:32:10.165 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:30)oggger - **** Providing Customer Details ******
+21:32:14.418 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Validating Expected Message
+21:32:14.489 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:61)oggger - ***** Finish Test Case
+21:32:36.103 [main] INFO  testCases.TC002_LoginTest.verify_Login(TC002_LoginTest.java:15)oggger - **** Staring TC_002_loginTest
+21:32:39.324 [main] INFO  testCases.TC002_LoginTest.verify_Login(TC002_LoginTest.java:37)oggger - **** Finish  TC_002_loginTest
+21:40:43.406 [main] DEBUG org.testng.log4testng.Logger.debug(Logger.java:82)oggger - suiteXmlPath: "C:\Users\Monther\eclipse-workspace2027\OpenCartPOM\master.xml"
+21:40:49.161 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:20)oggger - **** Starting TC001_AccountRegistrationTest
+21:40:49.340 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:24)oggger - **** Click on My Account ******
+21:40:50.269 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:26)oggger - **** Click on Register Link ******
+21:40:50.280 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:30)oggger - **** Providing Customer Details ******
+21:40:55.523 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Validating Expected Message
+21:40:55.593 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:61)oggger - ***** Finish Test Case
+21:41:05.122 [main] INFO  testCases.TC002_LoginTest.verify_Login(TC002_LoginTest.java:15)oggger - **** Staring TC_002_loginTest
+21:41:08.424 [main] INFO  testCases.TC002_LoginTest.verify_Login(TC002_LoginTest.java:37)oggger - **** Finish  TC_002_loginTest
